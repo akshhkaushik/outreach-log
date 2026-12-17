@@ -1,8 +1,8 @@
-# Outreach
+# Outreach log
 
 A public log of cold mail to AI startups: today's five drafts with the funding and hiring sources behind them, a reading list of new AI startups doing unusual things, and a running count of what has gone out.
 
-Live page: https://akshhkaushik.github.io/outreach/
+Live page: https://akshhkaushik.github.io/outreach-log/
 
 ## What is on the page
 
