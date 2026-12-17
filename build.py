@@ -342,7 +342,7 @@ def build(data):
         '</main><footer class="foot">'
         '<p>Updated %s. Built from <code>data.json</code> by <code>build.py</code>; '
         'the daily job rewrites the data and the page is rebuilt from it.</p>'
-        '<p><a href="https://github.com/akshhkaushik/outreach">Repository</a> \u00b7 '
+        '<p><a href="https://github.com/akshhkaushik/outreach-log">Repository</a> \u00b7 '
         '<a href="https://github.com/akshhkaushik">GitHub</a> \u00b7 '
         '<a href="https://www.linkedin.com/in/aksh-kaushik-047187317/">LinkedIn</a></p>'
         '</footer></div>' % e(long_day(data["updated"]))
