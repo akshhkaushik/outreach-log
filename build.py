@@ -29,9 +29,26 @@ SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep",
          "Oct", "Nov", "Dec"]
 
 # Anything matching these must never reach the built page.
-FORBIDDEN = ["akshhkaushik@gmail.com", "aksh.heisenberg@gmail.com", "rurradvisors@gmail.com"]
+FORBIDDEN = ["akshhkaushik@gmail.com", "aksh.heisenberg@gmail.com", "rurradvisors@gmail.com",
+             "96677 60192", "9667760192"]
 
 e = html.escape
+
+# The signature line with his phone number is dropped from everything published.
+# The drafts that actually send keep it; this page does not.
+PHONE_LINES = ("+91 96677 60192", "+919667760192", "+91 9667760192")
+
+
+def public_body(text):
+    keep = []
+    for line in text.splitlines():
+        bare = line.replace(" ", "").replace("-", "")
+        if any(bare.startswith(p.replace(" ", "")) and len(bare) <= len(p.replace(" ", "")) + 2
+               for p in PHONE_LINES):
+            continue
+        keep.append(line)
+    return "\n".join(keep)
+
 
 
 def long_day(iso):
@@ -239,7 +256,7 @@ def draft_articles(drafts):
                e(d["hiringLine"]), e(d["hiringUrl"]),
                "Hiring source" if d["branch"] == "hiring" else "Their page",
                e(d["route"]), branch_label, branch_text,
-               e(d["subject"]), e(d["body"]), e(d["fit"]), caveat)
+               e(d["subject"]), e(public_body(d["body"])), e(d["fit"]), caveat)
         )
     return "".join(out)
 
