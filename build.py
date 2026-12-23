@@ -261,6 +261,13 @@ def draft_articles(drafts):
     return "".join(out)
 
 
+def count_word(n):
+    """The number of news items, spelled out, so the lede cannot say five and list six."""
+    words = {0: "No", 1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six",
+             7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten"}
+    return words.get(n, str(n))
+
+
 def news_items(news):
     out = []
     for n in news:
@@ -350,9 +357,10 @@ def build(data):
     body.append(
         '<section id="news" role="tabpanel" aria-label="News" hidden>'
         '<h2>New AI startups doing unusual things</h2>'
-        '<p class="lede">Five things worth knowing about, each read at the source on %s. This is the '
+        '<p class="lede">%s thing%s worth knowing about, each read at the source on %s. This is the '
         'reading list, not a hiring list.</p>%s</section>'
-        % (e(long_day(data["updated"])), news_items(news))
+        % (count_word(len(news)), "" if len(news) == 1 else "s",
+           e(long_day(data["updated"])), news_items(news))
     )
 
     body.append(
@@ -404,3 +412,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
