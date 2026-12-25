@@ -4,9 +4,9 @@
   "sentAsOf": "2026-12-24",
   "counts": {
     "replied": 16,
-    "noreply": 153,
+    "noreply": 154,
     "bounced": 14,
-    "sent": 183
+    "sent": 184
   },
   "sendRule": {
     "paused": true,
