@@ -1,163 +1,163 @@
 {
- "updated": "2026-12-23",
- "batchDate": "2026-12-23",
- "sentAsOf": "2026-12-23",
- "counts": {
-  "replied": 16,
-  "noreply": 147,
-  "bounced": 14,
-  "sent": 177
- },
- "sendRule": {
-  "paused": false,
-  "configured": "Eligible drafts may be sent at 20:00 IST."
- },
- "drafts": [
-  {
-   "id": "olbrain",
-   "name": "Olbrain",
-   "where": "Gurugram",
-   "funding": "About $315,000 in angel funding across two rounds",
-   "fundingUrl": "https://startup77.com/news/funding-updates/olbrain-raises-315k-agentic-ai",
-   "fundingSource": "Startup77, 22 Dec 2026",
-   "branch": "skills",
-   "hiringLine": "Their careers page says they are not hiring right now, and describes the platform as auditable agent identity with decisions that stay attributable and verifiable.",
-   "hiringUrl": "https://olbrain.com/careers",
-   "route": "Their contact page",
-   "subject": "I would love to contribute to Olbrain",
-   "body": "Hi Olbrain team,\n\nYour careers page says you are not hiring right now, so this is not an application. The line I keep coming back to is that a decision should stay attributable and verifiable, because that is the part of agent systems that most teams add last and need first.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and at Digibuks I worked on an MCP-based tool for filing taxes through Indian government systems, where a step that silently did not run was the failure that mattered. At Sidekick I built AI agents for small manufacturers in the US from October to December 2026.\n\nI'm based in India, and Olbrain is in Gurugram. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the Olbrain team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.",
-   "fit": "Auditable agent identity and attributable decisions is Veritas extended to agents, which is the closest thing he has built to their product.",
-   "caveat": "They are not hiring, so this is a note to the company rather than an application.",
-   "status": "sent",
-   "statusLine": "Sent 23 Dec at 20:10 IST with the corrected CV attached."
+  "updated": "2026-12-25",
+  "batchDate": "2026-12-25",
+  "sentAsOf": "2026-12-24",
+  "counts": {
+    "replied": 16,
+    "noreply": 153,
+    "bounced": 14,
+    "sent": 183
   },
-  {
-   "id": "vibetensor",
-   "name": "VibeTensor",
-   "where": "Remote, India",
-   "funding": "No funding round published that I could verify.",
-   "fundingUrl": "https://vibetensor.com/",
-   "fundingSource": "Their site, read 23 Dec 2026",
-   "branch": "hiring",
-   "hiringLine": "Their jobs board lists a Founding AI/ML Engineer, remote, plus a Member of Technical Staff role on agent identity and attestation.",
-   "hiringUrl": "https://vibetensor.zohorecruit.in/jobs/Careers/251178000000399500/Founding-AI-ML-Engineer",
-   "route": "A published address on their site",
-   "subject": "I would love to contribute to VibeTensor",
-   "body": "Hi VibeTensor team,\n\nYou are hiring a Founding AI/ML Engineer and a Member of Technical Staff on agent identity and attestation, and the product line is signed evidence of what an agent actually did. That is the same question as whether a claim can be checked later by someone who does not trust the system that produced it.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and at Digibuks I worked on an MCP-based tool for filing taxes through Indian government systems, where the checks that mattered asserted a step ran rather than that the output looked right. At Sidekick I built AI agents for small manufacturers in the US from October to December 2026.\n\nI'm based in India, so the remote roles work. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the VibeTensor team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.",
-   "fit": "Signed evidence of agent activity is the closest match to Veritas in this batch, and both roles are remote from India.",
-   "caveat": "The roles are applied for through their jobs board, so this email is a note to the company alongside that.",
-   "status": "sent",
-   "statusLine": "Sent 23 Dec at 20:10 IST with the corrected CV attached."
+  "sendRule": {
+    "paused": true,
+    "configured": "On hold for the US holidays: 20:00 IST is 09:30 on the American east coast, so this batch waits for Monday 28 Dec at 20:00 IST unless he says otherwise. Comify, VyomIC and SpaceRelays are ready; NuPlay AI and ASTRM stay held for lack of a published address."
   },
-  {
-   "id": "lever",
-   "name": "Lever AI",
-   "where": "Bangalore, in office",
-   "funding": "Angel-funded; the team says a $10M seed round is targeted in the next eight months.",
-   "fundingUrl": "https://uselever.ai/careers/founding-engineer",
-   "fundingSource": "Their careers page, read 23 Dec 2026",
-   "branch": "hiring",
-   "hiringLine": "Their careers page lists a Founding Engineer in Bangalore, in office, covering tool layers such as MCP servers, browser automation and agents that change live enterprise systems.",
-   "hiringUrl": "https://uselever.ai/careers/founding-engineer",
-   "route": "Their careers page",
-   "subject": "I would love to contribute to Lever AI",
-   "body": "Hi Lever AI team,\n\nYour Founding Engineer role in Bangalore covers tool layers such as MCP servers, browser automation and agents that read and change live enterprise systems. The part that decides whether that product works is what the agent is allowed to do, and how you find out afterwards what it did.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nAt Digibuks I worked on an MCP-based tool for filing taxes through Indian government systems, which is an agent acting inside a system that punishes a wrong write. I built Veritas, which keeps a claim tied to its evidence, and at Sidekick I built AI agents for small manufacturers in the US from October to December 2026.\n\nI'm based in India, and Bangalore is reachable from Pilani. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the Lever AI team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.",
-   "fit": "MCP tool layers plus agents writing into live enterprise systems is the Digibuks orchestrator, in a company that is still small enough for a founding role.",
-   "caveat": "In office in Bangalore, which he can do during his 2028 internship year rather than during term.",
-   "status": "sent",
-   "statusLine": "Sent 23 Dec at 20:10 IST with the corrected CV attached."
-  },
-  {
-   "id": "rezifi",
-   "name": "Rezifi",
-   "where": "Remote, India",
-   "funding": "No funding round published that I could verify.",
-   "fundingUrl": "https://rezifi.com/careers/generative-ai-engineer",
-   "fundingSource": "Their careers page, read 23 Dec 2026",
-   "branch": "hiring",
-   "hiringLine": "Their careers page lists a Gen AI Engineer, remote in India, at Rs 20L to Rs 30L, posted 14 Dec, covering the resume tailor, the form copilot and the evals that keep both honest.",
-   "hiringUrl": "https://rezifi.com/careers/generative-ai-engineer",
-   "route": "No published hiring address",
-   "subject": "I would love to contribute to Rezifi",
-   "body": "Hi Rezifi team,\n\nYou are hiring a Gen AI Engineer, remote in India, to run the LLM work inside Rezifi: the resume tailor, the copilot that reads any job form, and the evals that keep both honest. The eval line is the one I'd want, because a tailor that invents one fact is worse than no tailor.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties an assessment to the evidence behind it. At Sidekick I built AI agents for small manufacturers in the US from October to December 2026, mostly structured outputs, tool use and noticing when a step silently did not run.\n\nI'm based in India, so a remote role works. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the Rezifi team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.",
-   "fit": "Evals plus structured extraction over forms is the closest thing on the list to what he has built, and it is remote from India.",
-   "caveat": "No hiring address published; the role is applied for through their site. Nothing submitted.",
-   "status": "held",
-   "statusLine": "No hiring address published; the role is applied for through their site. Nothing submitted."
-  },
-  {
-   "id": "adalat",
-   "name": "Adalat AI",
-   "where": "India",
-   "funding": "No funding round published that I could verify.",
-   "fundingUrl": "https://adalat.ai/careers",
-   "fundingSource": "Their careers page, read 23 Dec 2026",
-   "branch": "hiring",
-   "hiringLine": "Their careers page lists open roles on the justice-tech stack and a machine learning engineer role on model runtime, with no published application address.",
-   "hiringUrl": "https://adalat.ai/careers",
-   "route": "No published hiring address",
-   "subject": "I would love to contribute to Adalat AI",
-   "body": "Hi Adalat AI team,\n\nIndia's courts carry over fifty million pending cases, and Adalat is building models and workflows that understand legal nuance down to the district level. The engineering problem I'd want is the one behind a clerk trusting an output: what the model saw, and whether the same answer holds on the next file.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to its evidence, and Transcript Commons, with captions-first Python workers and searchable transcripts, which is what replaying a failed run needs. At Sidekick I built AI agents for small manufacturers in the US from October to December 2026.\n\nI'm based in India. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the Adalat AI team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.",
-   "fit": "Evidence and replay over documents is close to his Veritas and Transcript Commons work, and the company is India-based.",
-   "caveat": "Only a support inbox is published, not a hiring address. Nothing submitted.",
-   "status": "held",
-   "statusLine": "Only a support inbox is published, not a hiring address. Nothing submitted."
-  }
- ],
- "news": [
-  {
-   "id": "olbrain",
-   "name": "Olbrain",
-   "on": "2026-12-22",
-   "source": "Startup77, 22 Dec 2026",
-   "sourceUrl": "https://startup77.com/news/funding-updates/olbrain-raises-315k-agentic-ai",
-   "what": "Gurugram-based Olbrain Labs raised about $315,000 in angel funding across two rounds for its enterprise agentic-AI platform, The Machine Brain.",
-   "why": "It sells auditable agent identity, with decisions that stay attributable and verifiable, which is the part of agent systems most teams add last."
-  },
-  {
-   "id": "lever",
-   "name": "Lever AI",
-   "on": "2026-12-23",
-   "source": "Lever AI careers page, read 23 Dec 2026",
-   "sourceUrl": "https://uselever.ai/careers/founding-engineer",
-   "what": "Bangalore-based Lever AI builds agents that operate other companies’ software in production, and is hiring a founding engineer in office.",
-   "why": "Its stated revenue is $300k ARR within three months, and the work is tool layers and browser automation on live enterprise systems, where a wrong write is not recoverable."
-  },
-  {
-   "id": "vibetensor",
-   "name": "VibeTensor",
-   "on": "2026-12-23",
-   "source": "VibeTensor site, read 23 Dec 2026",
-   "sourceUrl": "https://vibetensor.com/",
-   "what": "An India-based AI product company shipping agent identity and signed-evidence tooling, with an open-source verification workflow.",
-   "why": "It treats what an agent did as evidence a third party can check, rather than as logs the operator controls."
-  },
-  {
-   "id": "thirdbracket",
-   "name": "Third Bracket",
-   "on": "2026-12-22",
-   "source": "ForPressRelease, 22 Dec 2026",
-   "sourceUrl": "https://www.forpressrelease.com/forpressrelease/652319/4/smart-hiring-platform-third-bracket-raises-close-to-rs-5-crore-in-seed-funding",
-   "what": "Raised close to Rs 5 crore in seed funding from a group of HNIs for an AI-led hiring and talent-intelligence platform.",
-   "why": "Hiring is the first place where an AI judgement about a person has legal weight, which makes the explanation as important as the ranking."
-  },
-  {
-   "id": "adalat",
-   "name": "Adalat AI",
-   "on": "2026-12-23",
-   "source": "Adalat AI careers page, read 23 Dec 2026",
-   "sourceUrl": "https://adalat.ai/careers",
-   "what": "Building an AI stack for Indian courts, with models tuned to legal nuance and district-level language, against more than fifty million pending cases.",
-   "why": "The value depends on a clerk trusting an output enough to act on it, which is a provenance problem before it is a model problem."
-  },
-  {
-   "id": "sensesemi",
-   "name": "Sensesemi",
-   "on": "2026-12-17",
-   "source": "Konsulteer, 17 Dec 2026",
-   "sourceUrl": "https://www.konsulteer.com/article/sensesemi-technologies-raises-25-crore-seed-funding-to-develop-low-power-edge-ai-chips",
-   "what": "Raised Rs 25 crore led by Piper Serica to build low-power system-on-chips that put AI inference, wireless and analogue processing on one die.",
-   "why": "Edge inference in a sensor is a different constraint from a data centre: the model has to fit the power budget, not the other way round."
-  }
- ]
+  "drafts": [
+    {
+      "id": "comify",
+      "name": "Comify",
+      "where": "New Delhi",
+      "funding": "Undisclosed maiden round led by Lenskart as a strategic investor",
+      "fundingUrl": "https://entrackr.com/snippets/lenskart-backs-ai-customer-engagement-startup-comify-in-maiden-funding-round-12874060",
+      "fundingSource": "Entrackr, 7 Dec 2026",
+      "branch": "skills",
+      "hiringLine": "Entrackr reports the money will fund hiring across machine learning and engineering; no individual roles are posted that I could find.",
+      "hiringUrl": "https://entrackr.com/snippets/lenskart-backs-ai-customer-engagement-startup-comify-in-maiden-funding-round-12874060",
+      "route": "A published address on their site",
+      "subject": "I would love to contribute to Comify",
+      "body": "Hi Comify team,\n\nComify runs one AI agent per customer instead of segments or rules, and Lenskart was using it before it invested. The problem I would want is the one behind a number like 1.28 crore autonomous messages: knowing which of those messages should never have gone out, and being able to show a brand why each one did.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties a claim to the evidence behind it and re-checks the claim later.\n\nI'm based in India. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the Comify team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
+      "fit": "A per-customer agent with a decisioning engine is close to his eval-separation work, and the team is small and India-based.",
+      "caveat": "",
+      "status": "ready",
+      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless he says otherwise."
+    },
+    {
+      "id": "vyomic",
+      "name": "VyomIC",
+      "where": "Bengaluru",
+      "funding": "$11.5 Mn round led by Rainmatter, with Speciale Invest, BYT Capital, DeVC and GVFL",
+      "fundingUrl": "https://economictimes.indiatimes.com/tech/funding/spacetech-startup-vyomic-raises-11-5-million-to-build-gps-independent-satellite-navigation/articleshow/136788273.cms",
+      "fundingSource": "ETtech, 16 Dec 2026",
+      "branch": "skills",
+      "hiringLine": "Their careers page lists GNSS signal design, navigation, receiver, RF, satellite systems and mission planning engineers, all Bengaluru and full time.",
+      "hiringUrl": "https://www.vyomic.space/careers",
+      "route": "A published address on their site",
+      "subject": "I would love to contribute to VyomIC",
+      "body": "Hi VyomIC team,\n\nYour open roles are GNSS signal design, receivers and RF, so this is not an application for those. The problem I would want sits above the waveform: a navigation fix is only worth what the system's confidence in it is worth, and saying how much to trust a fix is an evaluation problem before it is a hardware one.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and the agent work I care about is the kind that notices when a step silently did not run.\n\nI'm based in India. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the VyomIC team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
+      "fit": "Confidence and evidence attached to an output is what he has built, though the company's engineering is RF and satellite hardware.",
+      "caveat": "Every open role is GNSS, RF or satellite systems engineering, outside what he has built; the letter offers evaluation work only.",
+      "status": "ready",
+      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless he says otherwise."
+    },
+    {
+      "id": "spacerelays",
+      "name": "SpaceRelays",
+      "where": "India",
+      "funding": "Rs 8.58 crore pre-seed led by Campus Fund, with Dhruva Space and the Skyroot Aerospace co-founders",
+      "fundingUrl": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
+      "fundingSource": "Entrackr, 16 Dec 2026",
+      "branch": "skills",
+      "hiringLine": "Their site publishes a careers address but no role list that I could find.",
+      "hiringUrl": "https://www.spacerelays.com/",
+      "route": "A published address on their site",
+      "subject": "I would love to contribute to SpaceRelays",
+      "body": "Hi SpaceRelays team,\n\nSpaceRelays is building compact optical terminals so satellites can move data without waiting for a ground station pass. Your site publishes a careers address but no role list, so this is not an application. The problem I would want is the link and pointing budget being checked automatically on every pass, because a terminal that silently loses lock costs the whole pass and nobody finds out until the data does not arrive.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and the work I care about is noticing when a step silently did not run.\n\nI'm based in India. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the SpaceRelays team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
+      "fit": "Automated checking of a link is close to his evidence work, but the company is optical hardware and he has no photonics background.",
+      "caveat": "Optical and RF hardware is outside what he has built; the letter offers verification tooling only.",
+      "status": "ready",
+      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless he says otherwise."
+    },
+    {
+      "id": "nuplay",
+      "name": "NuPlay AI",
+      "where": "India",
+      "funding": "Undisclosed strategic investment from IndiGo Ventures, extending its Series A",
+      "fundingUrl": "https://www.livemint.com/companies/news/indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-customer-service-11797909385650.html",
+      "fundingSource": "Livemint, 22 Dec 2026",
+      "branch": "skills",
+      "hiringLine": "No individual roles posted that I could find; the investment is to expand AI-led solutions for customer service, hiring and frontline workforce management.",
+      "hiringUrl": "https://www.livemint.com/companies/news/indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-customer-service-11797909385650.html",
+      "route": "No published hiring address",
+      "subject": "I would love to contribute to NuPlay AI",
+      "body": "Hi NuPlay team,\n\nNuPlay runs self-improving agents across customer service and frontline workflows, and IndiGo Ventures has just extended the Series A. The problem I would want is what self-improving means when a run goes wrong: which change made it better, and whether the same answer holds on the next ticket.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it, and Transcript Commons, with captions-first Python workers and searchable transcripts, which is what replaying a failed run needs.\n\nI'm based in India. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the NuPlay AI team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
+      "fit": "Replay and evidence over agent runs is exactly his Veritas and Transcript Commons work, and the company is India-based.",
+      "caveat": "No contact address is published on their site.",
+      "status": "held",
+      "statusLine": "No contact address published; their site offers only a demo booking. Nothing submitted."
+    },
+    {
+      "id": "astrm",
+      "name": "ASTRM Intelligence Labs",
+      "where": "Bengaluru",
+      "funding": "$8.3 Mn led by Elevation Capital, with Mukesh Bansal of Meraki Labs",
+      "fundingUrl": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+      "fundingSource": "Inc42, 15 Dec 2026",
+      "branch": "skills",
+      "hiringLine": "Inc42 reports the round funds engineering hires; their site lists no open roles.",
+      "hiringUrl": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+      "route": "No published hiring address",
+      "subject": "I would love to contribute to ASTRM Intelligence Labs",
+      "body": "Hi ASTRM team,\n\nASTRM is building the intelligence layer that lets sensors, unmanned platforms and command systems from different manufacturers share one picture. The problem I would want is trust between those systems: when one sensor's track contradicts another's, which one a commander should believe, and what evidence travels with the answer.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2029. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me 2028 as a full internship year, so I can work during that year.\n\nI'd love to work with the ASTRM Intelligence Labs team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
+      "fit": "Evidence behind a decision is his Veritas work; defence procurement and field conditions are not.",
+      "caveat": "Defence field work is outside his experience, and there is no published address.",
+      "status": "held",
+      "statusLine": "No contact address published on their site. Nothing submitted."
+    }
+  ],
+  "news": [
+    {
+      "id": "comify",
+      "name": "Comify",
+      "on": "2026-12-07",
+      "source": "Entrackr, 7 Dec 2026",
+      "sourceUrl": "https://entrackr.com/snippets/lenskart-backs-ai-customer-engagement-startup-comify-in-maiden-funding-round-12874060",
+      "what": "Lenskart took a strategic stake in Comify, a Delhi-based startup running one AI agent per customer instead of segments and rules.",
+      "why": "Lenskart was a customer before it was an investor, which is the only kind of reference that says the agent actually ran in production."
+    },
+    {
+      "id": "vyomic",
+      "name": "VyomIC",
+      "on": "2026-12-16",
+      "source": "ETtech, 16 Dec 2026",
+      "sourceUrl": "https://economictimes.indiatimes.com/tech/funding/spacetech-startup-vyomic-raises-11-5-million-to-build-gps-independent-satellite-navigation/articleshow/136788273.cms",
+      "what": "Bengaluru-based VyomIC raised $11.5 million led by Rainmatter to build satellite navigation that does not depend on GPS.",
+      "why": "A sovereign navigation constellation is a decade of work, and the confidence model that says how much to trust a fix is usually added last."
+    },
+    {
+      "id": "spacerelays",
+      "name": "SpaceRelays",
+      "on": "2026-12-16",
+      "source": "Entrackr, 16 Dec 2026",
+      "sourceUrl": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
+      "what": "SpaceRelays raised Rs 8.58 crore in pre-seed funding led by Campus Fund for chip-scale optical terminals that let satellites talk without a ground station.",
+      "why": "A terminal that loses lock silently costs an entire pass, which makes it a verification problem as much as a photonics one."
+    },
+    {
+      "id": "nuplay",
+      "name": "NuPlay AI",
+      "on": "2026-12-22",
+      "source": "Livemint, 22 Dec 2026",
+      "sourceUrl": "https://www.livemint.com/companies/news/indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-customer-service-11797909385650.html",
+      "what": "IndiGo Ventures made a strategic investment in NuPlay AI, extending its Series A, to build AI for customer service, hiring and frontline workforce management.",
+      "why": "Self-improving agents need a record of which change made them better, or the improvement is a story rather than a result."
+    },
+    {
+      "id": "astrm",
+      "name": "ASTRM Intelligence Labs",
+      "on": "2026-12-15",
+      "source": "Inc42, 15 Dec 2026",
+      "sourceUrl": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+      "what": "ASTRM raised $8.3 million led by Elevation Capital for an intelligence layer that lets sensors and unmanned platforms from different manufacturers share one battlefield picture.",
+      "why": "When two sensors disagree, somebody has to decide which one a commander believes, and that decision needs evidence attached."
+    },
+    {
+      "id": "obin",
+      "name": "Obin",
+      "on": "2026-12-08",
+      "source": "Obin, 8 Dec 2026",
+      "sourceUrl": "https://www.obin.ai/blog/obin-raises-35m-series-a",
+      "what": "Obin raised a $28 million Series A led by Peak XV Partners, with a strategic investment from New York Life, for governed AI agents inside financial services.",
+      "why": "It sells traceability as the product, which is the argument every enterprise agent pitch eventually has to make."
+    }
+  ]
 }

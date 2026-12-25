@@ -225,7 +225,7 @@ def stats(items):
 def draft_articles(drafts):
     out = []
     for i, d in enumerate(drafts, 1):
-        status = "Sent" if d["status"] == "sent" else "Held"
+        status = {"sent": "Sent", "ready": "Ready", "held": "Held"}[d["status"]]
         branch_label = "Branch: hiring" if d["branch"] == "hiring" else "Branch: no posted role"
         branch_text = (
             "The first line names the role and where it was seen."
@@ -300,7 +300,7 @@ def validate(data):
                 problems.append("draft %r missing %s" % (d.get("name"), key))
         if d.get("branch") not in ("hiring", "skills"):
             problems.append("draft %r has unknown branch" % d.get("name"))
-        if d.get("status") not in ("sent", "held"):
+        if d.get("status") not in ("sent", "held", "ready"):
             problems.append("draft %r has unknown status" % d.get("name"))
     for n in data.get("news", []):
         for key in ("name", "what", "why", "source", "sourceUrl"):
@@ -315,6 +315,17 @@ def build(data):
     counts = data["counts"]
 
     sent = sum(1 for d in drafts if d["status"] == "sent")
+    ready = sum(1 for d in drafts if d["status"] == "ready")
+    held = sum(1 for d in drafts if d["status"] == "held")
+    if sent:
+        status_sentence = "%d of today\u2019s five went out" % sent
+    else:
+        status_sentence = "None of today\u2019s five has gone out yet"
+    if ready:
+        status_sentence += "; %d %s ready to go out" % (ready, "is" if ready == 1 else "are")
+    if held:
+        status_sentence += "; %d %s held" % (held, "is" if held == 1 else "are")
+    status_sentence += "."
 
     body = []
     body.append(HEAD.replace("__CSS__", CSS))
@@ -344,13 +355,12 @@ def build(data):
         '<h2>Today\u2019s five</h2>'
         '<p class="lede">Five AI startups a day, each one either hiring or freshly funded. '
         'Every draft is written from one of two branches: a posted role, or the work the product '
-        'needs. %d of today\u2019s five went out; %d are held because the company only takes an '
-        'application form.</p>'
+        'needs. %s</p>'
         '<p class="note"><b>How they get sent</b>%s Every draft goes from his personal Gmail with '
         'the CV attached, subject line <em>I would love to contribute to &lt;Company&gt;</em>, and '
         'only to an address the company publishes.</p>'
         '%s</section>'
-        % (sent, len(drafts) - sent, e(data["sendRule"]["configured"]), draft_articles(drafts))
+        % (status_sentence, e(data["sendRule"]["configured"]), draft_articles(drafts))
     )
 
     # News
