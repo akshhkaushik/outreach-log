@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-27",
   "batchDate": "2026-12-28",
-  "sentAsOf": "2026-12-24",
+  "sentAsOf": "2026-12-27",
   "counts": {
-    "replied": 16,
-    "noreply": 154,
+    "replied": 17,
+    "noreply": 163,
     "bounced": 14,
-    "sent": 184
+    "sent": 194
   },
   "sendRule": {
     "paused": false,
@@ -26,10 +26,10 @@
       "route": "A published address on their site",
       "subject": "I would love to contribute to Firefighter",
       "body": "Hi Firefighter team,\n\nFirefighter runs on WhatsApp for food, drink and beauty brands in India, chasing payments, finding co-packers, checking a Blinkit rank and a label claim. The problem I would want is the one behind a confident answer about a buyer's email: when the assistant is not sure, saying so, and showing what it actually checked before it says anything.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Firefighter team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
-      "fit": "A WhatsApp agent answering business questions with facts is close to his eval-separation work, and the team is tiny and India-based.",
+      "fit": "A WhatsApp agent answering business questions with facts is close to your eval-separation work, and the team is tiny and India-based.",
       "caveat": "",
       "status": "ready",
-      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless he says otherwise."
+      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless you say otherwise."
     },
     {
       "id": "totum",
@@ -44,10 +44,10 @@
       "route": "A published address on their site",
       "subject": "I would love to contribute to Totum",
       "body": "Hi Totum team,\n\nTotum runs autonomous accounting agents across Gmail, Slack, Tally, PDFs and spreadsheets, doing bank and vendor reconciliation and GST and TDS checks. The problem I would want is the one a client asks first: which entries the agent changed, and on what evidence, because a reconciled book nobody can audit is worse than an unreconciled one.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Totum team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
-      "fit": "Reconciliation with an audit trail is his Veritas work pointed at books, and the company is India-based and small.",
+      "fit": "Reconciliation with an audit trail is your Veritas work pointed at books, and the company is India-based and small.",
       "caveat": "",
       "status": "ready",
-      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless he says otherwise."
+      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless you say otherwise."
     },
     {
       "id": "blackbird",
@@ -62,10 +62,10 @@
       "route": "A published address on their site",
       "subject": "I would love to contribute to Blackbird Finance",
       "body": "Hi Blackbird team,\n\nBlackbird prepares GST invoices, LUT exports, FIRC and GSTR filings for Indian businesses paid from abroad, and says nothing is filed without you. The part I would want is the check before filing: which number came from which document, and what happens when a payment arrives with no matching FIRC.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and the agent work I care about is the kind that notices when a step silently did not run.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Blackbird Finance team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
-      "fit": "A filing pipeline that has to prove each number is close to his Veritas work, and the company is India-based and tiny.",
+      "fit": "A filing pipeline that has to prove each number is close to your Veritas work, and the company is India-based and tiny.",
       "caveat": "",
       "status": "ready",
-      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless he says otherwise."
+      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless you say otherwise."
     },
     {
       "id": "lenz",
@@ -80,10 +80,10 @@
       "route": "A published address on their site",
       "subject": "I would love to contribute to Lenz",
       "body": "Hi Lenz team,\n\nLenz checks the statements and citations in a document against primary sources and flags what does not hold, with evidence for each flag and a fix where the sources give one. That is the problem I have spent my own time on from the other side: keeping the thing that generates separate from the thing that checks, so a claim cannot grade its own homework.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties a claim to the evidence behind it and re-checks it.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Lenz team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
-      "fit": "Claim-to-evidence checking is exactly his Veritas project, and the product sells to the kind of teams whose documents he already writes.",
+      "fit": "Claim-to-evidence checking is your Veritas project almost exactly, and the product sells to the kind of teams whose documents you already write.",
       "caveat": "",
       "status": "ready",
-      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless he says otherwise."
+      "statusLine": "Published address verified; the batch is on hold for the US holidays and goes Monday 28 Dec at 20:00 IST unless you say otherwise."
     },
     {
       "id": "airlock",
@@ -98,7 +98,7 @@
       "route": "No published hiring address",
       "subject": "I would love to contribute to Airlock",
       "body": "Hi Airlock team,\n\nAirlock sits between an agent and a production database, so the agent gets a scoped, revocable token instead of a password and can only touch the tables and columns a policy allows. The problem I would want is proving the policy held afterwards: which query ran, under which token, and what the agent was told it could see.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it, and the agent work I care about is the kind that notices when a step silently did not run.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Airlock team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
-      "fit": "Scoped access with an audit trail is his Veritas work plus agent plumbing, and the team is tiny.",
+      "fit": "Scoped access with an audit trail is your Veritas work plus agent plumbing, and the team is tiny.",
       "caveat": "The only published address is a security inbox.",
       "status": "held",
       "statusLine": "The only address published is a security inbox for vulnerability reports. Nothing submitted."
