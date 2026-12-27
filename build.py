@@ -268,6 +268,35 @@ def count_word(n):
     return words.get(n, str(n))
 
 
+def short_day(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return "%d %s" % (d, SHORT[m - 1])
+
+
+def not_cold_note(data):
+    """Mail that is not cold outreach gets its own line: counted, never hidden,
+    never named. Ids make the record complete without publishing who was written to."""
+    rows = data.get("notCold") or []
+    if not rows:
+        return ""
+    threads = sum(1 for r in rows if r.get("kind") == "thread")
+    keepers = sum(1 for r in rows if r.get("kind") == "maintainer")
+    parts = []
+    if threads:
+        parts.append("%d repl%s in threads that were already open" % (threads, "y" if threads == 1 else "ies"))
+    if keepers:
+        parts.append("%d note%s to maintainers of projects he contributes to" % (keepers, "" if keepers == 1 else "s"))
+    items = "; ".join(
+        "%s \u00b7 %s \u00b7 %s" % (short_day(r["on"]),
+                                     "a note to a maintainer" if r.get("kind") == "maintainer" else "a reply in an open thread",
+                                     r["id"])
+        for r in rows)
+    return ('<p class="privacy">Not counted above: %d mail%s that %s not cold outreach, %s. '
+            'Each one, newest first, with its message id: %s.</p>'
+            % (len(rows), "" if len(rows) == 1 else "s", "is" if len(rows) == 1 else "are",
+               " and ".join(parts), items))
+
+
 def news_items(news):
     out = []
     for n in news:
@@ -302,6 +331,12 @@ def validate(data):
             problems.append("draft %r has unknown branch" % d.get("name"))
         if d.get("status") not in ("sent", "held", "ready"):
             problems.append("draft %r has unknown status" % d.get("name"))
+    for r in data.get("notCold", []):
+        for key in ("on", "kind", "id"):
+            if not r.get(key):
+                problems.append("notCold row missing %s" % key)
+        if r.get("kind") not in ("thread", "maintainer"):
+            problems.append("notCold row has unknown kind %r" % r.get("kind"))
     for n in data.get("news", []):
         for key in ("name", "what", "why", "source", "sourceUrl"):
             if not n.get(key):
@@ -340,7 +375,8 @@ def build(data):
         + '<p class="privacy">Counts only, no names: who was written to, which companies answered '
         'and what they said stay in a private log. What is here is today\u2019s batch and the '
         'reading list.</p>'
-        '</header>'
+        + not_cold_note(data)
+        + '</header>'
         '<nav class="tabs" role="tablist" aria-label="Sections">'
         '<button class="tab" role="tab" data-panel="drafts" aria-selected="true" aria-controls="drafts">'
         'Drafts<span>%d</span></button>'

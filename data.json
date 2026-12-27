@@ -3,10 +3,10 @@
   "batchDate": "2026-12-28",
   "sentAsOf": "2026-12-27",
   "counts": {
-    "replied": 17,
-    "noreply": 163,
+    "replied": 5,
+    "noreply": 157,
     "bounced": 14,
-    "sent": 194
+    "sent": 176
   },
   "sendRule": {
     "paused": false,
@@ -158,6 +158,98 @@
       "sourceUrl": "https://getfrostbyte.dev",
       "what": "A small project tracker built so coding agents read and update the same board a person does.",
       "why": "One person built it in public and put it on Hacker News, which is how most of the interesting agent tooling is arriving now."
+    }
+  ],
+  "notCold": [
+    {
+      "on": "2026-12-27",
+      "kind": "maintainer",
+      "id": "1a2b7b9f90ff1bfc"
+    },
+    {
+      "on": "2026-12-26",
+      "kind": "thread",
+      "id": "1a2b33ffbcd80f8d"
+    },
+    {
+      "on": "2026-12-23",
+      "kind": "maintainer",
+      "id": "1a29eed8f82c9eb7"
+    },
+    {
+      "on": "2026-12-21",
+      "kind": "maintainer",
+      "id": "1a29820d3ba0fad6"
+    },
+    {
+      "on": "2026-12-15",
+      "kind": "thread",
+      "id": "1a2797d754e1f914"
+    },
+    {
+      "on": "2026-12-08",
+      "kind": "thread",
+      "id": "1a254f93e3b84b38"
+    },
+    {
+      "on": "2026-12-06",
+      "kind": "thread",
+      "id": "1a24bc388bc3a4b7"
+    },
+    {
+      "on": "2026-12-03",
+      "kind": "thread",
+      "id": "1a23b4a9e92c27c8"
+    },
+    {
+      "on": "2026-12-03",
+      "kind": "thread",
+      "id": "1a23b37866f8d8a1"
+    },
+    {
+      "on": "2026-12-02",
+      "kind": "thread",
+      "id": "1a237774e81758e8"
+    },
+    {
+      "on": "2026-11-24",
+      "kind": "thread",
+      "id": "1a20c052a8e1a07e"
+    },
+    {
+      "on": "2026-11-24",
+      "kind": "thread",
+      "id": "1a20bf507bc96f3f"
+    },
+    {
+      "on": "2026-11-21",
+      "kind": "thread",
+      "id": "1a1fd5643982af4c"
+    },
+    {
+      "on": "2026-11-20",
+      "kind": "thread",
+      "id": "1a1f70797c8807f7"
+    },
+    {
+      "on": "2026-11-19",
+      "kind": "thread",
+      "id": "1a1effaaff5618e0"
+    },
+    {
+      "on": "2026-11-18",
+      "kind": "thread",
+      "id": "1a1eeae67844a6b0"
+    },
+    {
+      "on": "2026-11-16",
+      "kind": "thread",
+      "id": "1a1e110a62215e24"
+    },
+    {
+      "on": "2026-11-16",
+      "kind": "thread",
+      "id": "1a1e10d38e015edf"
     }
   ]
 }
