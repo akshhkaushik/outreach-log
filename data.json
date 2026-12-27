@@ -6,7 +6,8 @@
     "replied": 5,
     "noreply": 157,
     "bounced": 14,
-    "sent": 176
+    "sent": 176,
+    "repliedAny": 17
   },
   "sendRule": {
     "paused": false,

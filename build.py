@@ -82,7 +82,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,7.5vw,80px);
   line-height:.92;letter-spacing:-.03em;margin:16px 0 0}
 .dek{max-width:54ch;margin:20px 0 0;font-size:17px;line-height:1.55;color:var(--ink-2)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:40px 0 0;
+.stats{display:grid;grid-template-columns:repeat(5,1fr);margin:40px 0 0;
   padding:0;border-top:1px solid var(--rule)}
 .stats>div{padding:15px 14px 0 0}
 .stats>div+div{padding-left:14px;border-left:1px solid var(--rule)}
@@ -371,11 +371,11 @@ def build(data):
         '<p class="dek">Cold mail to AI startups, kept in the open: today\u2019s five, the news behind '
         'them, and a running count of what has gone out.</p>'
         + stats([("Mails sent", counts["sent"]), ("Came back", counts["replied"]),
+                 ("Replies overall", counts.get("repliedAny", counts["replied"])),
                  ("Bounced", counts["bounced"]), ("Drafts today", len(drafts))])
         + '<p class="privacy">Counts only, no names: who was written to, which companies answered '
         'and what they said stay in a private log. What is here is today\u2019s batch and the '
         'reading list.</p>'
-        + not_cold_note(data)
         + '</header>'
         '<nav class="tabs" role="tablist" aria-label="Sections">'
         '<button class="tab" role="tab" data-panel="drafts" aria-selected="true" aria-controls="drafts">'
@@ -410,7 +410,9 @@ def build(data):
     )
 
     body.append(
-        '</main><footer class="foot">'
+        '</main>'
+        + not_cold_note(data)
+        + '<footer class="foot">'
         '<p>Updated %s. Built from <code>data.json</code> by <code>build.py</code>; '
         'the daily job rewrites the data and the page is rebuilt from it.</p>'
         '<p><a href="https://github.com/akshhkaushik/outreach-log">Repository</a> \u00b7 '
