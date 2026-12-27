@@ -356,7 +356,7 @@ def build(data):
         '<p class="lede">Five AI startups a day, each one either hiring or freshly funded. '
         'Every draft is written from one of two branches: a posted role, or the work the product '
         'needs. %s</p>'
-        '<p class="note"><b>How they get sent</b>%s Every draft goes from his personal Gmail with '
+        '<p class="note"><b>How they get sent</b>%s Every draft goes from Aksh’s personal Gmail with '
         'the CV attached, subject line <em>I would love to contribute to &lt;Company&gt;</em>, and '
         'only to an address the company publishes.</p>'
         '%s</section>'
