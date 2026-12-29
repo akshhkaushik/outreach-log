@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-29",
   "batchDate": "2026-12-29",
-  "sentAsOf": "2026-12-28",
+  "sentAsOf": "2026-12-29",
   "counts": {
     "replied": 6,
-    "noreply": 176,
+    "noreply": 181,
     "bounced": 14,
-    "sent": 196,
+    "sent": 201,
     "repliedAny": 19
   },
   "sendRule": {
@@ -29,8 +29,8 @@
       "body": "Hi Future AGI team,\n\nFuture AGI is built around the moment an agent breaks: catch it, know why, fix it. That is the half of agent work I keep ending up in. The problem I would want is the one your own demo shows, where v1 scores 67% and v2 scores 91%, and the hard question is whether the run that produced 91% can be trusted to score the next one the same way.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties a claim to the evidence behind it and re-checks the claim later.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Future AGI team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Evaluation kept separate from the generator is exactly your product's premise, and you have a Bengaluru office.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 29 Dec at 20:00 IST with the 2028 CV attached."
     },
     {
       "id": "jiviq",
@@ -47,8 +47,8 @@
       "body": "Hi Jiviq team,\n\nJiviq answers from a founder's own docs and says so when it does not know, which is the sentence most support agents are built to avoid. The problem I would want is the one behind that sentence: proving, after the fact, which document an answer came from and which question had no document at all.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Jiviq team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Answer-level evidence over a small document set is your product's core, and your Veritas work is the same shape.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 29 Dec at 20:00 IST with the 2028 CV attached."
     },
     {
       "id": "reverhost",
@@ -65,8 +65,8 @@
       "body": "Hi Reverhost team,\n\nReverhost lets a coding agent deploy an app without a human touching a dashboard, which means the failure that matters is a deploy that reports success and serves the previous version. The problem I would want is making that visible: what was actually built, what is actually live, and how you would know the difference.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and the agent work I care about is the kind that notices when a step silently did not run.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Reverhost team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Deploy verification for agent-run releases is your Veritas work with a build log attached, and the team is tiny.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 29 Dec at 20:00 IST with the 2028 CV attached."
     },
     {
       "id": "hellotxt",
@@ -83,8 +83,8 @@
       "body": "Hi hello.txt team,\n\nhello.txt puts one plain-text file at the top of a site so that a person and an agent read the same introduction, including what a visitor may do. The problem I would want is the one a spec like this meets first: sites whose file says one thing and whose pages do another, and whether a reader can tell which it should trust.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Hello.txt team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "A machine-readable promise that has to match the page is your Veritas work in a different format, and the project is a spec, so it is small.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 29 Dec at 20:00 IST with the 2028 CV attached."
     },
     {
       "id": "findchats",
@@ -101,8 +101,8 @@
       "body": "Hi FindChats team,\n\nFindChats searches a person's own ChatGPT, Claude and Gemini history offline and lands on the exact message rather than the chat list. The problem I would want is the one that makes that hard to trust: an index that is a day behind, and a deep link that opens the right conversation at the wrong turn.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Transcript Commons, with captions-first Python workers and searchable transcripts, which is what replaying a failed run needs, and Veritas, which ties a claim to the evidence behind it.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the FindChats team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Exact-turn indexing and offline search is close to your Transcript Commons work, and the product is one person's.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 29 Dec at 20:00 IST with the 2028 CV attached."
     }
   ],
   "news": [
@@ -162,6 +162,11 @@
     }
   ],
   "notCold": [
+    {
+      "on": "2026-12-29",
+      "kind": "maintainer",
+      "id": "1a2c1df3ca08b3a6"
+    },
     {
       "on": "2026-12-28",
       "kind": "thread",
