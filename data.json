@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-30",
   "batchDate": "2026-12-30",
-  "sentAsOf": "2026-12-29",
+  "sentAsOf": "2026-12-30",
   "counts": {
     "replied": 6,
-    "noreply": 181,
+    "noreply": 187,
     "bounced": 14,
-    "sent": 201,
+    "sent": 207,
     "repliedAny": 19
   },
   "sendRule": {
@@ -29,8 +29,8 @@
       "body": "Hi BANIN team,\n\nYou are hiring an AI Engineer to build and evaluate the models behind PatternAI and to own serving reliability, latency and monitoring in production. The second half of that is the part I keep choosing: an evaluation that runs beside the model, so a regression shows up as a number before a customer sees it.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties a claim to the evidence behind it and re-checks the claim later.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the BANIN team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Evaluation and serving reliability for a vision product is close to your eval-separation work, and the role is Bengaluru hybrid or remote in India.",
       "caveat": "The role leans on diffusion or transformer vision models, which you have not worked with; the letter offers the evaluation and reliability half.",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 30 Dec at 20:10 IST with the 2028 CV attached."
     },
     {
       "id": "saaya",
@@ -47,8 +47,8 @@
       "body": "Hi Saaya team,\n\nSaaya runs one agent across voice, video and chat and switches language mid-conversation, which is the point where an agent stops being a demo. The problem I would want is the one that shows up when a call goes wrong: what the model heard, which turn it acted on, and whether the same answer holds when the customer calls back in another language.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it, and Transcript Commons, with captions-first Python workers and searchable transcripts, which is what replaying a failed conversation needs.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Saaya team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Replaying a failed conversation is your Transcript Commons work, and the team is in Bengaluru and remote-friendly inside India.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 30 Dec at 20:10 IST with the 2028 CV attached."
     },
     {
       "id": "thewavly",
@@ -65,8 +65,8 @@
       "body": "Hi TheWavly team,\n\nTheWavly checks the order an agent is about to submit against what the person approved, and stops it before payment. That is a small window with a hard job: the check has to be right about a shoe size and a price cap, and wrong in the safe direction when it is unsure.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the TheWavly team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "A pre-payment check that has to fail safe is your Veritas work with money attached, and the team is one or two people.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 30 Dec at 20:10 IST with the 2028 CV attached."
     },
     {
       "id": "augurlo",
@@ -83,8 +83,8 @@
       "body": "Hi Augurlo team,\n\nAugurlo scores public predictions against what actually happened, 136 of them so far, which is a small dataset doing a hard job: deciding when a claim has been resolved rather than merely argued about. The problem I would want is that resolution step, because a scorecard is only as good as the rule that says a prediction was wrong.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Augurlo team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Resolving a claim against evidence is your Veritas work exactly, and the site is a small independent project.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 30 Dec at 20:10 IST with the 2028 CV attached."
     },
     {
       "id": "sculta",
@@ -101,8 +101,8 @@
       "body": "Hi Sculta team,\n\nSculta gives an agent a parametric CAD engine and a person a printable part, which is a pairing I have some claim on: I am a mechanical engineering student who builds agent tooling. The problem I would want is the check between them, because a model that changes one dimension and reports a valid part is exactly how a print fails eight hours later.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Sculta team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Geometry checks between an agent and a printer is a mechanical engineering problem with your verification habit on top, and the project is one studio.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 30 Dec at 20:10 IST with the 2028 CV attached."
     }
   ],
   "news": [
