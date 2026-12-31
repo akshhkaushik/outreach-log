@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-31",
   "batchDate": "2026-12-31",
-  "sentAsOf": "2026-12-30",
+  "sentAsOf": "2026-12-31",
   "counts": {
     "replied": 6,
-    "noreply": 187,
+    "noreply": 193,
     "bounced": 14,
-    "sent": 207,
-    "repliedAny": 19
+    "sent": 213,
+    "repliedAny": 20
   },
   "sendRule": {
     "paused": false,
@@ -29,8 +29,8 @@
       "body": "Hi CellAssist team,\n\nYou are hiring an AI / Voice Engineer to make live phone calls sound natural in 13 languages, and the part of that I would want is what happens when the call goes sideways: the caller interrupts, the answer is wrong, and the assistant has to notice before it reads the next line.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties a claim to the evidence behind it and re-checks the claim later.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the CellAssist team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Call-level evaluation for a voice agent is close to your eval-separation work, and the team is in Bengaluru with the role on-site.",
       "caveat": "The role is speech and turn-taking, which you have not built; the letter offers the evaluation and failure-detection side. It is also on-site in Bengaluru, so it would mean relocating from Pilani.",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 31 Dec at 20:02 IST with the 2028 CV attached."
     },
     {
       "id": "pipelai",
@@ -47,8 +47,8 @@
       "body": "Hi Pipelai team,\n\nPipelai runs builds, tests and signed releases for code that agents write faster than anyone can review it, on containers and on whole VMs with their own firmware and networks. The problem I would want is the trust boundary: proving a green run came from the commit the agent said it did, not from the one before it.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and the agent work I care about is the kind that notices when a step silently did not run.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Pipelai team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Proving a build matches its commit is your Veritas work with a CI log attached, and the team is tiny.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 31 Dec at 20:02 IST with the 2028 CV attached."
     },
     {
       "id": "wordspies",
@@ -65,8 +65,8 @@
       "body": "Hi Word Spies team,\n\nWord Spies benchmarks frontier models through a Codenames-style game, where a spymaster has to say what it means and a team has to guess it, and every game is saved with the model's stated reasoning. That is a better test than most benchmarks because the model cannot pass by pattern-matching a familiar question. The problem I would want is scoring the reasoning honestly, since a saved explanation is easy to write after the fact.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties a claim to the evidence behind it and re-checks it.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Word Spies team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "A game-based benchmark with saved reasoning is your eval-separation work with a leaderboard on top, and the project is small.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 31 Dec at 20:02 IST with the 2028 CV attached."
     },
     {
       "id": "clarena",
@@ -83,8 +83,8 @@
       "body": "Hi Clarena team,\n\nClarena runs 26 exercises across memory, reasoning, pitch and mental math, and the site is careful to say the results describe practice rather than intelligence. That care is the interesting part: adaptive difficulty is easy to claim and hard to show, because the person improving and the task getting easier look the same in the data.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties a claim to the evidence behind it and re-checks it.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Clarena team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Showing that a difficulty change is real rather than a scoring artefact is your evaluation work, and the product is small.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 31 Dec at 20:02 IST with the 2028 CV attached."
     },
     {
       "id": "pinin",
@@ -101,8 +101,8 @@
       "body": "Hi Pinin team,\n\nPinin restores family photos, colorising and repairing damage, and the promise on the page is that a memory comes back looking right. The problem I would want is the one nobody can eyeball: whether a restored face is still the same face, and how you would catch the case where the model invented detail that was never in the photograph.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Pinin team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Checking that a generated image kept its subject is your evaluation work with faces attached, and the team is small.",
       "caveat": "",
-      "status": "ready",
-      "statusLine": "Published address verified; goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 31 Dec at 20:02 IST with the 2028 CV attached."
     }
   ],
   "news": [
@@ -162,6 +162,11 @@
     }
   ],
   "notCold": [
+    {
+      "on": "2026-12-31",
+      "kind": "thread",
+      "id": "1a2cbae7a9fd7d2f"
+    },
     {
       "on": "2026-12-29",
       "kind": "maintainer",
