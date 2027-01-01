@@ -1,12 +1,12 @@
 {
   "updated": "2027-01-01",
   "batchDate": "2027-01-01",
-  "sentAsOf": "2026-12-31",
+  "sentAsOf": "2027-01-01",
   "counts": {
     "replied": 8,
-    "noreply": 189,
+    "noreply": 194,
     "bounced": 16,
-    "sent": 213,
+    "sent": 218,
     "repliedAny": 22
   },
   "sendRule": {
@@ -29,8 +29,8 @@
       "body": "Hi BrainBoot team,\n\nYou are hiring an AI Engineer to work on AXIOM, the engine that decides which of five truth-states a concept has reached for each student. The problem I would want is the one your naming already points at: a claim that a student has mastered something is only worth acting on if the evidence behind it is still there when you re-check it.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and CEO Voice, where the evaluation is kept separate from the generator so a good answer cannot pass on a bad judge.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the BrainBoot team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "A truth-state graph over what a learner actually knows is your Veritas work with a syllabus attached, and the team ships its own product out of Chennai.",
       "caveat": "The role asks for retrieval and evaluation work you have built, but not at the scale of a live exam product with thousands of questions; the letter offers the proof side rather than claiming that scale.",
-      "status": "ready",
-      "statusLine": "Goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 1 Jan at 20:11 IST with the 2028 CV attached."
     },
     {
       "id": "divyanetra",
@@ -47,8 +47,8 @@
       "body": "Hi DivyaNetra team,\n\nYour founder posted on 18 December that you are hiring an AI/ML Engineer to train and fine-tune models for forensic and legal work, on a small team where the models go into production. The problem I would want is the one forensic work makes unavoidable: an extracted fact has to point back at the page it came from, and still hold when someone re-reads the file a year later.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the DivyaNetra AI team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Document intelligence with an evidence trail is your Veritas work on the kind of file a court will read, and the team is in Delhi NCR.",
       "caveat": "The post asks for someone who has trained or fine-tuned models, which you have not done at that depth; the letter offers the evidence and evaluation side instead of claiming it.",
-      "status": "ready",
-      "statusLine": "Goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 1 Jan at 20:11 IST with the 2028 CV attached."
     },
     {
       "id": "rekursiv",
@@ -65,8 +65,8 @@
       "body": "Hi rekursiv team,\n\nYou are hiring a founding engineer to build systems that form hypotheses, design experiments and arrive at results nobody has published. The problem I would want is the one that decides whether any of it is worth anything: telling a real discovery apart from a result that only looks new because the check behind it was weak.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built CEO Voice, where the evaluation is kept separate from the generator, and Veritas, which ties a claim to the evidence behind it and re-checks it later.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year, and I would be working remote from India rather than relocating.\n\nI'd love to work with the rekursiv.ai team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Judging whether a machine's result is real is your eval-separation work with research on top, and the team is small enough that a founding role means the work itself.",
       "caveat": "The role is Bay Area or remote, and you have no US work authorisation, so remote from India is the only version that works; the letter says that plainly.",
-      "status": "ready",
-      "statusLine": "Goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 1 Jan at 20:11 IST with the 2028 CV attached."
     },
     {
       "id": "nivision",
@@ -83,8 +83,8 @@
       "body": "Hi Nivision team,\n\nYou are hiring a Senior AI Engineer to build the analysis core that turns recorded calls into decisions, for a product built by people who worked the call-centre floor. The problem I would want is the part a summary hides: whether what the model says happened in a call actually happened, and whether that still holds when a supervisor listens to the recording.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks the claim later, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Nivision team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "Scoring a claim against the recording it came from is your Veritas work with audio underneath, and the team is small.",
       "caveat": "The analysis core is Hebrew speech, which you have not worked in, and the posted role is senior; the letter offers the evidence-checking side.",
-      "status": "ready",
-      "statusLine": "Goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 1 Jan at 20:11 IST with the 2028 CV attached."
     },
     {
       "id": "plankore",
@@ -101,8 +101,8 @@
       "body": "Hi Plankore team,\n\nPlankore reads a plan set and produces the takeoff, which means every quantity in the output is a claim about a drawing. The problem I would want is the one that makes it usable on a real job: a quantity that points at the sheet and the line it came from, and gets flagged when a revision changes the drawing underneath it. As a first piece of work I would take one of your plan sets, re-issue it with a changed dimension, and show which takeoff lines should move and why.\n\nI'm a third-year Mechanical Engineering and Economics student at BITS Pilani, graduating in 2028. At Digibuks, I worked on an MCP-based tool for filing taxes through Indian government systems. At Sidekick, I built AI agents for small manufacturers in the US from October to December 2026.\n\nI built Veritas, which ties a claim to the evidence behind it and re-checks it when the source changes, and CEO Voice, where the evaluation is kept separate from the generator.\n\nI'm based in India. BITS gives me my final year as a complete internship year, so I can work during that year.\n\nI'd love to work with the Plankore team, in any tech-related role. If there is a concrete problem you own, I'd be glad to take it on.\n\nAksh Kaushik\nLinkedIn: https://www.linkedin.com/in/aksh-kaushik-047187317/\nGitHub: https://github.com/akshhkaushik\nPortfolio: https://akshhkaushik.github.io\nCV attached.\n",
       "fit": "A takeoff that cites its own sheet is your Veritas work with drawings instead of documents, and the team is engineers rather than a sales-led shop.",
       "caveat": "The only open role is sales, so this is a note rather than an application to a posted job.",
-      "status": "ready",
-      "statusLine": "Goes out at 20:00 IST with the 2028 CV unless you say otherwise."
+      "status": "sent",
+      "statusLine": "Sent 1 Jan at 20:11 IST with the 2028 CV attached."
     }
   ],
   "news": [
